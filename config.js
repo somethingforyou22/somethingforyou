@@ -71,7 +71,7 @@ const CONFIG = {
     title: "Push the balloons aside",
     prompt: "Swipe to slide them away. Tap one to pop it. Something is hiding underneath.",
     secretTitle: "Surprise!",
-    secret: "YYou are important and truly special. I hope this day brings you endless joy, happiness, and beautiful moments. Never forget how much you are appreciated. 🌙",
+    secret: "You are important and truly special. I hope this day brings you endless joy, happiness, and beautiful moments. Never forget how much you are appreciated. 🌙",
     wishes: [
       "May your year be full of laughter.",
       "May every wish you made tonight come true.",
