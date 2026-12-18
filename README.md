@@ -61,19 +61,3 @@ and inside jokes. That is what she will love most.
    then a letter, flip cards, gifts, photos, a fortune card and fireworks.
 
 The speaker button (top right) mutes all sound. Everything is generated in the browser, so there are no audio files.
-
-## Publish free on Netlify
-
-1. Unzip so you have a folder containing `index.html`.
-2. Go to **https://app.netlify.com/drop**, sign in (free), and drag the **whole folder** onto the page.
-3. In **Site configuration → Change site name** choose something friendly.
-4. Open the link on your phone first, then send it.
-
-To update later: **Deploys**, then drag the updated folder onto the deploy area.
-
-## Good to know
-
-- **The code is not real security.** It is checked in the browser, so anyone who views the page source can find it. It is a fun gate, not a lock.
-- Fonts (Fraunces and Great Vibes) load from Google Fonts. Offline, the page falls back to your device's serif and script fonts.
-- The microphone option needs the site to be served over https (Netlify does this).
-- Confetti, balloons, floating hearts and long animations switch off for people with "reduce motion" turned on.
