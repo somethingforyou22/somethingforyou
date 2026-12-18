@@ -49,17 +49,15 @@ const CONFIG = {
     { title: "A year of good surprises", text: "Good health, peace and lovely moments are heading your way." },
   ],
   // Shown after all three boxes are open
-  giftBonus: "Bonus gift: one very big hug, ready to collect whenever you want it. 🤗",
+  giftBonus: "Bonus gift: I have a gift waiting for you, ready to collect whenever you want it. 🤗",
 
   // The birthday fortune cards (she draws one at random)
   fortunes: [
     "Something you have been waiting for is closer than it looks.",
     "A conversation this year will change how you see yourself, for the better.",
-    "You will laugh until it hurts, and it will be about something tiny.",
     "A door you thought was closed is about to open.",
     "Your next big idea will show up when you are not looking for it.",
     "Someone is quietly very proud of you. More than one someone, actually.",
-    "This year you will say yes to something that scares you, and love it.",
     "The best day of your year has not happened yet.",
   ],
 
@@ -73,7 +71,7 @@ const CONFIG = {
     title: "Push the balloons aside",
     prompt: "Swipe to slide them away. Tap one to pop it. Something is hiding underneath.",
     secretTitle: "Surprise!",
-    secret: "You are important and truly special, and I am always here, gazing at you. 🌙",
+    secret: "YYou are important and truly special. I hope this day brings you endless joy, happiness, and beautiful moments. Never forget how much you are appreciated. 🌙",
     wishes: [
       "May your year be full of laughter.",
       "May every wish you made tonight come true.",
